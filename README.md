@@ -90,6 +90,13 @@ mappings:
   - tag: svc:smokeping
     job: smokeping-prober
     port: 9374
+  # One tag can feed multiple jobs (different ports on the same hosts).
+  - tag: svc:immich
+    job: immich_api
+    port: 8081
+  - tag: svc:immich
+    job: immich_microservices
+    port: 8082
 ```
 
 | Key | Description |
