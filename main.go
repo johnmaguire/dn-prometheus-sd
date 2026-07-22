@@ -10,6 +10,7 @@ import (
 	"os"
 	"os/signal"
 	"path/filepath"
+	"runtime/debug"
 	"sort"
 	"strings"
 	"syscall"
@@ -20,8 +21,19 @@ import (
 	"github.com/johnmaguire/dn-prometheus-sd/internal/filesd"
 )
 
-// version is set at build time via -ldflags "-X main.version=...".
+// version is set at build time via -ldflags "-X main.version=...". For
+// go-installed binaries it falls back to the module version from build info.
 var version = "dev"
+
+func buildVersion() string {
+	if version != "dev" {
+		return version
+	}
+	if bi, ok := debug.ReadBuildInfo(); ok && bi.Main.Version != "" && bi.Main.Version != "(devel)" {
+		return bi.Main.Version
+	}
+	return version
+}
 
 type options struct {
 	configPath string
@@ -45,7 +57,7 @@ func main() {
 	flag.Parse()
 
 	if showVersion {
-		fmt.Println("dn-prometheus-sd", version)
+		fmt.Println("dn-prometheus-sd", buildVersion())
 		return
 	}
 
