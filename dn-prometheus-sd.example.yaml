@@ -1,0 +1,37 @@
+# dn-prometheus-sd example config.
+# Maps Defined Networking host tags to Prometheus jobs.
+
+output_dir: /etc/prometheus/targets
+
+# prefer-ipv4 (default): use the IPv4 address, fall back to IPv6.
+# ipv4 / ipv6: strict; hosts without an address in that family are skipped.
+address_family: prefer-ipv4
+
+mappings:
+  - tag: svc:node-exporter
+    job: node
+    port: 9100
+  - tag: svc:windows-exporter
+    job: windows
+    port: 9182
+  - tag: svc:incus
+    job: incus
+    port: 8444
+  - tag: nebula:metrics
+    job: nebula
+    port: 9133
+  - tag: svc:smartctl-exporter
+    job: smart
+    port: 9633
+  - tag: svc:traefik
+    job: traefik
+    port: 8090
+  - tag: svc:cadvisor
+    job: cadvisor
+    port: 8080
+  - tag: svc:smokeping
+    job: smokeping-prober
+    port: 9374
+    # Optional: extra labels merged into every target group for this job.
+    # labels:
+    #   env: prod
