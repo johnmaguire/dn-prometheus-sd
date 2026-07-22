@@ -1,0 +1,26 @@
+[
+  {
+    "targets": [
+      "192.168.100.10:9100"
+    ],
+    "labels": {
+      "dn_name": "alpha.example.net"
+    }
+  },
+  {
+    "targets": [
+      "[fdef:c0::20]:9100"
+    ],
+    "labels": {
+      "dn_name": "v6only.example.net"
+    }
+  },
+  {
+    "targets": [
+      "192.168.100.30:9100"
+    ],
+    "labels": {
+      "dn_name": "zeta.example.net"
+    }
+  }
+]

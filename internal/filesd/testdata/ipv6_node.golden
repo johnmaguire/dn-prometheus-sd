@@ -1,0 +1,18 @@
+[
+  {
+    "targets": [
+      "[fdef:c0::20]:9100"
+    ],
+    "labels": {
+      "dn_name": "v6only.example.net"
+    }
+  },
+  {
+    "targets": [
+      "[fdef:c0::30]:9100"
+    ],
+    "labels": {
+      "dn_name": "zeta.example.net"
+    }
+  }
+]

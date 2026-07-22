@@ -1,0 +1,11 @@
+[
+  {
+    "targets": [
+      "192.168.100.30:8080"
+    ],
+    "labels": {
+      "dn_name": "zeta.example.net",
+      "team": "infra"
+    }
+  }
+]

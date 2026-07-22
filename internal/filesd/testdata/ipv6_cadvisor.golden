@@ -1,0 +1,11 @@
+[
+  {
+    "targets": [
+      "[fdef:c0::30]:8080"
+    ],
+    "labels": {
+      "dn_name": "zeta.example.net",
+      "team": "infra"
+    }
+  }
+]
