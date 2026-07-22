@@ -49,7 +49,7 @@ to empty your targets.
 ## Installation
 
 ```console
-$ go install github.com/JohnMaguire/dn-prometheus-sd@latest
+$ go install github.com/johnmaguire/dn-prometheus-sd@latest
 ```
 
 Or build from a checkout:

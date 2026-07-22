@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/config"
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/dnapi"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/config"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/dnapi"
 )
 
 var update = flag.Bool("update", false, "rewrite golden files")

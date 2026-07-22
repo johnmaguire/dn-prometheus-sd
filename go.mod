@@ -1,4 +1,4 @@
-module github.com/JohnMaguire/dn-prometheus-sd
+module github.com/johnmaguire/dn-prometheus-sd
 
 go 1.26.5
 

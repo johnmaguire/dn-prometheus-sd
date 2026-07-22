@@ -11,8 +11,8 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/config"
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/dnapi"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/config"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/dnapi"
 )
 
 // TargetGroup is one entry in a file_sd JSON file.

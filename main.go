@@ -15,9 +15,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/config"
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/dnapi"
-	"github.com/JohnMaguire/dn-prometheus-sd/internal/filesd"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/config"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/dnapi"
+	"github.com/johnmaguire/dn-prometheus-sd/internal/filesd"
 )
 
 // version is set at build time via -ldflags "-X main.version=...".
